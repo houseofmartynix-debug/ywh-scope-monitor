@@ -1,5 +1,5 @@
 {
-  "last_heartbeat_ts": 1796025792,
+  "last_heartbeat_ts": 1796119171,
   "programs": {
     "atg-public-bug-bounty-program": {
       "detail": {
@@ -544,16 +544,11 @@
           },
           {
             "asset_value": "MEDIUM",
-            "scope": "https://www.decathlon.(fr|ch|co.uk|it|nl|de|pt|es|be)/",
-            "type": "web-application"
-          },
-          {
-            "asset_value": "MEDIUM",
-            "scope": "https://www.decathlon.(hu|pl|ro|cz|com.tr)/",
+            "scope": "https://www.decathlon.(fr|ch|co.uk|it|nl|de|pt|es|be|pl|cz|ca|at|cl|co|ie|sk|mx|hu|ro|com.tr)/",
             "type": "web-application"
           }
         ],
-        "scopes_count": 5
+        "scopes_count": 4
       },
       "list": {
         "activity_area": "Retail",
@@ -565,7 +560,7 @@
         "demo": false,
         "disabled": false,
         "public": true,
-        "scopes_count": 5,
+        "scopes_count": 4,
         "secured": false,
         "slug": "decathlon",
         "status": "V",
@@ -2140,6 +2135,50 @@
         "slug": "kiteworks-public-bug-bounty-program-1",
         "status": "V",
         "title": "Kiteworks Public Bug Bounty Program",
+        "type": "bug-bounty",
+        "vdp": false
+      }
+    },
+    "komoju-public-bug-bounty-program": {
+      "detail": {
+        "out_of_scope": [
+          "Account squatting, or registering accounts to prevent others from signing up, is out of scope.",
+          "All domains or subdomains not listed in the above list of 'Scopes'"
+        ],
+        "scopes": [
+          {
+            "asset_value": "HIGH",
+            "scope": "https://doc.komoju.com/docs/fields-overview",
+            "type": "other"
+          },
+          {
+            "asset_value": "HIGH",
+            "scope": "https://multipay.staging.komoju-dev.com",
+            "type": "web-application"
+          },
+          {
+            "asset_value": "CRITICAL",
+            "scope": "https://yeswehack.staging.komoju.com",
+            "type": "web-application"
+          }
+        ],
+        "scopes_count": 3
+      },
+      "list": {
+        "activity_area": "Finance/Assurance",
+        "archived": false,
+        "bounty": true,
+        "bounty_reward_max": 7000,
+        "bounty_reward_min": 5,
+        "country": "JP",
+        "demo": false,
+        "disabled": false,
+        "public": true,
+        "scopes_count": 3,
+        "secured": false,
+        "slug": "komoju-public-bug-bounty-program",
+        "status": "V",
+        "title": "KOMOJU - Public Bug Bounty Program",
         "type": "bug-bounty",
         "vdp": false
       }
