@@ -4038,45 +4038,6 @@
         "vdp": false
       }
     },
-    "thuringer-aufbaubank-bug-bounty-program": {
-      "detail": {
-        "out_of_scope": [
-          "All 3rd parties are out of scope",
-          "All domains not listed In-Scope"
-        ],
-        "scopes": [
-          {
-            "asset_value": "CRITICAL",
-            "scope": "https://login.aufbaubank.de",
-            "type": "web-application"
-          },
-          {
-            "asset_value": "CRITICAL",
-            "scope": "https://thueringer-foerderportal.eu",
-            "type": "web-application"
-          }
-        ],
-        "scopes_count": 2
-      },
-      "list": {
-        "activity_area": "Finance/Assurance",
-        "archived": false,
-        "bounty": true,
-        "bounty_reward_max": 2000,
-        "bounty_reward_min": 50,
-        "country": "DE",
-        "demo": false,
-        "disabled": false,
-        "public": true,
-        "scopes_count": 2,
-        "secured": false,
-        "slug": "thuringer-aufbaubank-bug-bounty-program",
-        "status": "V",
-        "title": "Th\u00fcringer Aufbaubank Bug Bounty Program",
-        "type": "bug-bounty",
-        "vdp": false
-      }
-    },
     "toom-baumarkt-gmbh-bug-bounty-program": {
       "detail": {
         "out_of_scope": [
