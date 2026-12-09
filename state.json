@@ -1,5 +1,5 @@
 {
-  "last_heartbeat_ts": 1796718419,
+  "last_heartbeat_ts": 1796842557,
   "programs": {
     "atg-public-bug-bounty-program": {
       "detail": {
@@ -3493,53 +3493,6 @@
         "vdp": false
       }
     },
-    "sogexia": {
-      "detail": {
-        "out_of_scope": [
-          "Social media accounts",
-          "all domains not listed in scopes, noteworthy:",
-          "support.sogexia.com",
-          "www.sogexia.com",
-          "www.sogexiaclub.com"
-        ],
-        "scopes": [
-          {
-            "asset_value": "LOW",
-            "scope": "https://play.google.com/store/apps/details?id=io.gonative.android.xjndrq&hl=fr",
-            "type": "mobile-application-android"
-          },
-          {
-            "asset_value": "LOW",
-            "scope": "itmss://apps.apple.com/us/app/id1510360750?ign-mscache=1",
-            "type": "mobile-application-ios"
-          },
-          {
-            "asset_value": "LOW",
-            "scope": "https://my.sogexia.com",
-            "type": "web-application"
-          }
-        ],
-        "scopes_count": 3
-      },
-      "list": {
-        "activity_area": "CyberSec",
-        "archived": false,
-        "bounty": true,
-        "bounty_reward_max": 2000,
-        "bounty_reward_min": 100,
-        "country": "FR",
-        "demo": false,
-        "disabled": false,
-        "public": true,
-        "scopes_count": 3,
-        "secured": false,
-        "slug": "sogexia",
-        "status": "V",
-        "title": "Sogexia",
-        "type": "bug-bounty",
-        "vdp": false
-      }
-    },
     "swapcard": {
       "detail": {
         "out_of_scope": [
@@ -3625,7 +3578,7 @@
         "archived": false,
         "bounty": true,
         "bounty_reward_max": 2000,
-        "bounty_reward_min": 50,
+        "bounty_reward_min": 0,
         "country": "FR",
         "demo": false,
         "disabled": false,
