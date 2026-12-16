@@ -972,53 +972,53 @@
         "scopes": [
           {
             "asset_value": "CRITICAL",
-            "scope": "Hardware found on https://www.ezviz.com/category/security-wifi-cameras",
-            "type": "other"
+            "scope": "https://www.ezviz.com/product/dl056068/358645",
+            "type": "hardware"
           },
           {
             "asset_value": "CRITICAL",
-            "scope": "Hardware found on https://www.ezviz.com/category/smart-home",
-            "type": "other"
+            "scope": "https://www.ezviz.com/product/dl10/421264",
+            "type": "hardware"
           },
           {
-            "asset_value": "MEDIUM",
-            "scope": "*.eziot.com",
-            "type": "web-application"
+            "asset_value": "CRITICAL",
+            "scope": "https://www.ezviz.com/product/dl50fvs-plus5085/77729",
+            "type": "hardware"
           },
           {
-            "asset_value": "MEDIUM",
-            "scope": "*.ezviz.com",
-            "type": "web-application"
+            "asset_value": "CRITICAL",
+            "scope": "https://www.ezviz.com/product/ep4/70199",
+            "type": "hardware"
           },
           {
-            "asset_value": "MEDIUM",
-            "scope": "*.ezviz7.com",
-            "type": "web-application"
+            "asset_value": "CRITICAL",
+            "scope": "https://www.ezviz.com/product/ep8-ultra/174442",
+            "type": "hardware"
           },
           {
-            "asset_value": "MEDIUM",
-            "scope": "*.ezvizlife.com",
-            "type": "web-application"
+            "asset_value": "CRITICAL",
+            "scope": "https://www.ezviz.com/product/h6c-g1-4k/70921",
+            "type": "hardware"
           },
           {
-            "asset_value": "MEDIUM",
-            "scope": "*.ezvizru.com",
-            "type": "web-application"
+            "asset_value": "CRITICAL",
+            "scope": "https://www.ezviz.com/product/h9c+dual+3kr105/191727",
+            "type": "hardware"
           },
           {
-            "asset_value": "MEDIUM",
-            "scope": "*.hicloudcam.com,",
-            "type": "web-application"
+            "asset_value": "CRITICAL",
+            "scope": "https://www.ezviz.com/product/hb90-dual-kit/62742",
+            "type": "hardware"
           },
           {
-            "asset_value": "MEDIUM",
-            "scope": "*.hikops.com,",
-            "type": "web-application"
+            "asset_value": "CRITICAL",
+            "scope": "https://www.ezviz.com/product/hg2-600-pro/67950",
+            "type": "hardware"
           },
           {
-            "asset_value": "MEDIUM",
-            "scope": "*.ys7.com",
-            "type": "web-application"
+            "asset_value": "CRITICAL",
+            "scope": "https://www.ezviz.com/product/hp7-pro/64795",
+            "type": "hardware"
           },
           {
             "asset_value": "HIGH",
@@ -1034,25 +1034,258 @@
             "asset_value": "HIGH",
             "scope": "www.ezviz.com",
             "type": "web-application"
+          },
+          {
+            "asset_value": "MEDIUM",
+            "scope": "*.eziot.com",
+            "type": "wildcard"
+          },
+          {
+            "asset_value": "MEDIUM",
+            "scope": "*.ezviz.com",
+            "type": "wildcard"
+          },
+          {
+            "asset_value": "MEDIUM",
+            "scope": "*.ezviz7.com",
+            "type": "wildcard"
+          },
+          {
+            "asset_value": "MEDIUM",
+            "scope": "*.ezvizlife.com",
+            "type": "wildcard"
+          },
+          {
+            "asset_value": "MEDIUM",
+            "scope": "*.ezvizru.com",
+            "type": "wildcard"
+          },
+          {
+            "asset_value": "MEDIUM",
+            "scope": "*.hicloudcam.com",
+            "type": "wildcard"
+          },
+          {
+            "asset_value": "MEDIUM",
+            "scope": "*.hikops.com",
+            "type": "wildcard"
+          },
+          {
+            "asset_value": "MEDIUM",
+            "scope": "*.ys7.com",
+            "type": "wildcard"
           }
         ],
-        "scopes_count": 13
+        "scopes_count": 21
       },
       "list": {
         "activity_area": "Tech - Other",
         "archived": false,
         "bounty": true,
-        "bounty_reward_max": 420,
+        "bounty_reward_max": 1000,
         "bounty_reward_min": 1,
         "country": "CN",
         "demo": false,
         "disabled": false,
         "public": true,
-        "scopes_count": 13,
+        "scopes_count": 21,
         "secured": false,
         "slug": "ezviz-bug-bounty-program",
         "status": "V",
         "title": "Ezviz - Bug Bounty Program",
+        "type": "bug-bounty",
+        "vdp": false
+      }
+    },
+    "fdj-united-online-betting-gaming-bug-bounty-program": {
+      "detail": {
+        "out_of_scope": [
+          "All domains or subdomains not listed in the above list of 'Scopes' should be considered to be out of scope"
+        ],
+        "scopes": [
+          {
+            "asset_value": "CRITICAL",
+            "scope": "https://cdn.unicdn.net/apk/UnibetCasino.apk",
+            "type": "mobile-application-android"
+          },
+          {
+            "asset_value": "CRITICAL",
+            "scope": "https://itunes.apple.com/gb/app/unibet-casino-slots-games/id905382680",
+            "type": "mobile-application-ios"
+          },
+          {
+            "asset_value": "CRITICAL",
+            "scope": "https://itunes.apple.com/gb/app/unibet-live-sports-betting/id463335337",
+            "type": "mobile-application-ios"
+          },
+          {
+            "asset_value": "CRITICAL",
+            "scope": "(se|fi|uk).bingo.com",
+            "type": "web-application"
+          },
+          {
+            "asset_value": "HIGH",
+            "scope": "/blog/ (or translated equivalent) endpoints on our sites",
+            "type": "web-application"
+          },
+          {
+            "asset_value": "CRITICAL",
+            "scope": "en.casinohuone.com",
+            "type": "web-application"
+          },
+          {
+            "asset_value": "CRITICAL",
+            "scope": "en.kolikkopelit.com",
+            "type": "web-application"
+          },
+          {
+            "asset_value": "CRITICAL",
+            "scope": "en.ottokasino.com",
+            "type": "web-application"
+          },
+          {
+            "asset_value": "CRITICAL",
+            "scope": "fi.mariacasino.com",
+            "type": "web-application"
+          },
+          {
+            "asset_value": "CRITICAL",
+            "scope": "fi.unibet.com",
+            "type": "web-application"
+          },
+          {
+            "asset_value": "CRITICAL",
+            "scope": "https://pci.kindredgroup.com",
+            "type": "web-application"
+          },
+          {
+            "asset_value": "CRITICAL",
+            "scope": "https://www.32red.com/",
+            "type": "web-application"
+          },
+          {
+            "asset_value": "CRITICAL",
+            "scope": "int.32red.com",
+            "type": "web-application"
+          },
+          {
+            "asset_value": "CRITICAL",
+            "scope": "payment.bingo.com",
+            "type": "web-application"
+          },
+          {
+            "asset_value": "CRITICAL",
+            "scope": "payment.casinohuone.com",
+            "type": "web-application"
+          },
+          {
+            "asset_value": "CRITICAL",
+            "scope": "payment.kolikkopelit.com",
+            "type": "web-application"
+          },
+          {
+            "asset_value": "CRITICAL",
+            "scope": "payment.mariacasino.(com|se|ee|dk)",
+            "type": "web-application"
+          },
+          {
+            "asset_value": "CRITICAL",
+            "scope": "payment.ottocasino.se",
+            "type": "web-application"
+          },
+          {
+            "asset_value": "CRITICAL",
+            "scope": "payment.ottokasino.com",
+            "type": "web-application"
+          },
+          {
+            "asset_value": "CRITICAL",
+            "scope": "payment.storspelare.se",
+            "type": "web-application"
+          },
+          {
+            "asset_value": "CRITICAL",
+            "scope": "payment.storspiller.com",
+            "type": "web-application"
+          },
+          {
+            "asset_value": "CRITICAL",
+            "scope": "payment.unibet.(com\u00ad|it|se|co.uk|be|nl|dk|ro|ee|ie|com.au|mt)",
+            "type": "web-application"
+          },
+          {
+            "asset_value": "CRITICAL",
+            "scope": "payment.vladcazino.ro",
+            "type": "web-application"
+          },
+          {
+            "asset_value": "CRITICAL",
+            "scope": "www.bingo.com",
+            "type": "web-application"
+          },
+          {
+            "asset_value": "CRITICAL",
+            "scope": "www.casinohuone.com",
+            "type": "web-application"
+          },
+          {
+            "asset_value": "CRITICAL",
+            "scope": "www.kolikkopelit.com",
+            "type": "web-application"
+          },
+          {
+            "asset_value": "CRITICAL",
+            "scope": "www.mariacasino.(com|se|ee|dk)",
+            "type": "web-application"
+          },
+          {
+            "asset_value": "CRITICAL",
+            "scope": "www.ottocasino.se",
+            "type": "web-application"
+          },
+          {
+            "asset_value": "CRITICAL",
+            "scope": "www.ottokasino.com",
+            "type": "web-application"
+          },
+          {
+            "asset_value": "CRITICAL",
+            "scope": "www.storspelare.se",
+            "type": "web-application"
+          },
+          {
+            "asset_value": "CRITICAL",
+            "scope": "www.storspiller.com",
+            "type": "web-application"
+          },
+          {
+            "asset_value": "CRITICAL",
+            "scope": "www.unibet.(com\u00ad|it|se|co.uk|be|nl|dk|ro|ee|ie|com.au|mt)",
+            "type": "web-application"
+          },
+          {
+            "asset_value": "CRITICAL",
+            "scope": "www.vladcazino.ro",
+            "type": "web-application"
+          }
+        ],
+        "scopes_count": 33
+      },
+      "list": {
+        "activity_area": "Media & Entertainment",
+        "archived": false,
+        "bounty": true,
+        "bounty_reward_max": 15000,
+        "bounty_reward_min": 50,
+        "country": "SE",
+        "demo": false,
+        "disabled": false,
+        "public": true,
+        "scopes_count": 33,
+        "secured": false,
+        "slug": "fdj-united-online-betting-gaming-bug-bounty-program",
+        "status": "V",
+        "title": "FDJ United (Online Betting and Gaming) - Bug Bounty program",
         "type": "bug-bounty",
         "vdp": false
       }
