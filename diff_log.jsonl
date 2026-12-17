@@ -405,3 +405,4 @@
 {"event": {"kind": "scope_removed", "scope": {"asset_value": "MEDIUM", "scope": "*.hicloudcam.com,", "type": "web-application"}}, "sent": true, "slug": "ezviz-bug-bounty-program", "title": "Ezviz - Bug Bounty Program", "ts": 1797445437}
 {"event": {"kind": "scope_removed", "scope": {"asset_value": "MEDIUM", "scope": "*.hikops.com,", "type": "web-application"}}, "sent": true, "slug": "ezviz-bug-bounty-program", "title": "Ezviz - Bug Bounty Program", "ts": 1797445438}
 {"event": {"kind": "scope_removed", "scope": {"asset_value": "MEDIUM", "scope": "*.ys7.com", "type": "web-application"}}, "sent": true, "slug": "ezviz-bug-bounty-program", "title": "Ezviz - Bug Bounty Program", "ts": 1797445439}
+{"event": {"field": "bounty_reward_max", "kind": "field_change", "new": 3000, "old": 5000}, "sent": true, "slug": "louis-vuitton-malletier-public-bug-bounty-program", "title": "Louis Vuitton Malletier - Public Bug Bounty Program", "ts": 1797532849}
