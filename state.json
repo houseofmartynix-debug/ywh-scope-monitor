@@ -4278,6 +4278,7 @@
           "https://uat-lift.vfsglobal.com/_angular/main.8dbd1aa97c38b188.js?v=6.0.29",
           "https://uat-lift.vfsglobal.com/_angular/main.c05c54e8703c3a9f.js?v=6.0.36",
           "https://ukvitest.vfsglobal.com/_angular/main.3ca04c44a2718f71.js?v=1.0.22",
+          "https://vdp.vfsglobal.com/",
           "https://vire.vfsglobal.com",
           "myeasydocs.co.il",
           "nssr-7.vfsglobal.com",
@@ -4302,6 +4303,11 @@
           {
             "asset_value": "CRITICAL",
             "scope": "evisa.gov.mz",
+            "type": "web-application"
+          },
+          {
+            "asset_value": "CRITICAL",
+            "scope": "expocitydubaivfs.com",
             "type": "web-application"
           },
           {
@@ -4415,7 +4421,7 @@
             "type": "wildcard"
           }
         ],
-        "scopes_count": 26
+        "scopes_count": 27
       },
       "list": {
         "activity_area": "Other",
@@ -4427,7 +4433,7 @@
         "demo": false,
         "disabled": false,
         "public": true,
-        "scopes_count": 26,
+        "scopes_count": 27,
         "secured": false,
         "slug": "vfs-global-bug-bounty-program",
         "status": "V",
