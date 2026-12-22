@@ -409,3 +409,4 @@
 {"event": {"kind": "scope_added", "scope": {"asset_value": "CRITICAL", "scope": "expocitydubaivfs.com", "type": "web-application"}}, "sent": true, "slug": "vfs-global-bug-bounty-program", "title": "VFS Global Bug Bounty Program", "ts": 1797872213}
 {"event": {"kind": "oos_added", "rule": "https://vdp.vfsglobal.com/"}, "sent": true, "slug": "vfs-global-bug-bounty-program", "title": "VFS Global Bug Bounty Program", "ts": 1797872214}
 {"event": {"kind": "program_removed"}, "sent": true, "slug": "teamviewer-bounty-program", "title": "TeamViewer - Bounty Program", "ts": 1797962938}
+{"event": {"kind": "program_removed"}, "sent": true, "slug": "otto-de-bug-bounty", "title": "OTTO.DE Bug Bounty", "ts": 1797980564}
