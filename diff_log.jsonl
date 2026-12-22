@@ -408,3 +408,4 @@
 {"event": {"field": "bounty_reward_max", "kind": "field_change", "new": 3000, "old": 5000}, "sent": true, "slug": "louis-vuitton-malletier-public-bug-bounty-program", "title": "Louis Vuitton Malletier - Public Bug Bounty Program", "ts": 1797532849}
 {"event": {"kind": "scope_added", "scope": {"asset_value": "CRITICAL", "scope": "expocitydubaivfs.com", "type": "web-application"}}, "sent": true, "slug": "vfs-global-bug-bounty-program", "title": "VFS Global Bug Bounty Program", "ts": 1797872213}
 {"event": {"kind": "oos_added", "rule": "https://vdp.vfsglobal.com/"}, "sent": true, "slug": "vfs-global-bug-bounty-program", "title": "VFS Global Bug Bounty Program", "ts": 1797872214}
+{"event": {"kind": "program_removed"}, "sent": true, "slug": "teamviewer-bounty-program", "title": "TeamViewer - Bounty Program", "ts": 1797962938}
