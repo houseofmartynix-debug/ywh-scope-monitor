@@ -1,5 +1,5 @@
 {
-  "last_heartbeat_ts": 1797995813,
+  "last_heartbeat_ts": 1798103924,
   "programs": {
     "atg-public-bug-bounty-program": {
       "detail": {
@@ -4195,6 +4195,11 @@
           },
           {
             "asset_value": "CRITICAL",
+            "scope": "https://www.qatarvisacenter.com/",
+            "type": "web-application"
+          },
+          {
+            "asset_value": "CRITICAL",
             "scope": "https://www.vfsglobalcustomerexperience.com/CustomerFeedback/GeneralFeedback/Index",
             "type": "web-application"
           },
@@ -4254,7 +4259,7 @@
             "type": "wildcard"
           }
         ],
-        "scopes_count": 27
+        "scopes_count": 28
       },
       "list": {
         "activity_area": "Other",
@@ -4266,7 +4271,7 @@
         "demo": false,
         "disabled": false,
         "public": true,
-        "scopes_count": 27,
+        "scopes_count": 28,
         "secured": false,
         "slug": "vfs-global-bug-bounty-program",
         "status": "V",
