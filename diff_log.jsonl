@@ -411,3 +411,8 @@
 {"event": {"kind": "program_removed"}, "sent": true, "slug": "teamviewer-bounty-program", "title": "TeamViewer - Bounty Program", "ts": 1797962938}
 {"event": {"kind": "program_removed"}, "sent": true, "slug": "otto-de-bug-bounty", "title": "OTTO.DE Bug Bounty", "ts": 1797980564}
 {"event": {"kind": "scope_added", "scope": {"asset_value": "CRITICAL", "scope": "https://www.qatarvisacenter.com/", "type": "web-application"}}, "sent": true, "slug": "vfs-global-bug-bounty-program", "title": "VFS Global Bug Bounty Program", "ts": 1798103924}
+{"event": {"kind": "scope_added", "scope": {"asset_value": "HIGH", "scope": "https://oneapi.pinelabs.com", "type": "api"}}, "sent": true, "slug": "pine-labs-bug-bounty-program", "title": "Pine Labs Bug Bounty Program", "ts": 1798458782}
+{"event": {"kind": "scope_added", "scope": {"asset_value": "HIGH", "scope": "https://springboard-growthx.prod.pinelabs.com", "type": "api"}}, "sent": true, "slug": "pine-labs-bug-bounty-program", "title": "Pine Labs Bug Bounty Program", "ts": 1798458783}
+{"event": {"kind": "scope_added", "scope": {"asset_value": "MEDIUM", "scope": "https://springboard.pinelabs.com", "type": "api"}}, "sent": true, "slug": "pine-labs-bug-bounty-program", "title": "Pine Labs Bug Bounty Program", "ts": 1798458784}
+{"event": {"kind": "scope_added", "scope": {"asset_value": "MEDIUM", "scope": "https://springboardmdp.pinelabs.com", "type": "api"}}, "sent": true, "slug": "pine-labs-bug-bounty-program", "title": "Pine Labs Bug Bounty Program", "ts": 1798458784}
+{"event": {"kind": "scope_added", "scope": {"asset_value": "HIGH", "scope": "https://one.pinelabs.com", "type": "web-application"}}, "sent": true, "slug": "pine-labs-bug-bounty-program", "title": "Pine Labs Bug Bounty Program", "ts": 1798458785}
