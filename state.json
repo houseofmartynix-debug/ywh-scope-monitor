@@ -1,5 +1,5 @@
 {
-  "last_heartbeat_ts": 1798401427,
+  "last_heartbeat_ts": 1798495250,
   "programs": {
     "atg-public-bug-bounty-program": {
       "detail": {
@@ -3317,11 +3317,6 @@
             "type": "api"
           },
           {
-            "asset_value": "HIGH",
-            "scope": "https://oneapi.pinelabs.com",
-            "type": "api"
-          },
-          {
             "asset_value": "CRITICAL",
             "scope": "https://pinepg.in",
             "type": "api"
@@ -3329,21 +3324,6 @@
           {
             "asset_value": "CRITICAL",
             "scope": "https://pluralcheckout.pinepg.in",
-            "type": "api"
-          },
-          {
-            "asset_value": "HIGH",
-            "scope": "https://springboard-growthx.prod.pinelabs.com",
-            "type": "api"
-          },
-          {
-            "asset_value": "MEDIUM",
-            "scope": "https://springboard.pinelabs.com",
-            "type": "api"
-          },
-          {
-            "asset_value": "MEDIUM",
-            "scope": "https://springboardmdp.pinelabs.com",
             "type": "api"
           },
           {
@@ -3398,11 +3378,6 @@
           },
           {
             "asset_value": "HIGH",
-            "scope": "https://one.pinelabs.com",
-            "type": "web-application"
-          },
-          {
-            "asset_value": "HIGH",
             "scope": "https://pinepgconsole.in:9099",
             "type": "web-application"
           },
@@ -3442,7 +3417,7 @@
             "type": "web-application"
           }
         ],
-        "scopes_count": 27
+        "scopes_count": 22
       },
       "list": {
         "activity_area": "Tech - Other",
@@ -3454,7 +3429,7 @@
         "demo": false,
         "disabled": false,
         "public": true,
-        "scopes_count": 27,
+        "scopes_count": 22,
         "secured": false,
         "slug": "pine-labs-bug-bounty-program",
         "status": "V",
