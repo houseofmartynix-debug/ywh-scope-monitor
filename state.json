@@ -336,6 +336,40 @@
         "vdp": false
       }
     },
+    "cybermalveillance-gouv-fr-sensibilization-prevention-and-support-in-terms-of-cybersecurity": {
+      "detail": {
+        "out_of_scope": [
+          "Anything that is not explicitely listed in scope section",
+          "https://www.cybermalveillance.gouv.fr"
+        ],
+        "scopes": [
+          {
+            "asset_value": "CRITICAL",
+            "scope": "https://pprd.cybermalveillance.gouv.fr",
+            "type": "web-application"
+          }
+        ],
+        "scopes_count": 1
+      },
+      "list": {
+        "activity_area": "Tech - Other",
+        "archived": false,
+        "bounty": true,
+        "bounty_reward_max": 2000,
+        "bounty_reward_min": 50,
+        "country": "FR",
+        "demo": false,
+        "disabled": false,
+        "public": true,
+        "scopes_count": 1,
+        "secured": false,
+        "slug": "cybermalveillance-gouv-fr-sensibilization-prevention-and-support-in-terms-of-cybersecurity",
+        "status": "V",
+        "title": "Cybermalveillance.gouv.fr  - sensibilization, prevention and support in terms of cybersecurity",
+        "type": "bug-bounty",
+        "vdp": false
+      }
+    },
     "dana-bug-bounty-program": {
       "detail": {
         "out_of_scope": [
@@ -2368,65 +2402,6 @@
         "slug": "kiteworks-public-bug-bounty-program-1",
         "status": "V",
         "title": "Kiteworks Public Bug Bounty Program",
-        "type": "bug-bounty",
-        "vdp": false
-      }
-    },
-    "louis-vuitton-malletier-public-bug-bounty-program": {
-      "detail": {
-        "out_of_scope": [
-          "*.louisvuitton.com",
-          "All domains, subdomains or assets not listed in the above list of 'Scopes' must be considered as out of the scope of this program"
-        ],
-        "scopes": [
-          {
-            "asset_value": "CRITICAL",
-            "scope": "*.api.louisvuitton.com",
-            "type": "api"
-          },
-          {
-            "asset_value": "CRITICAL",
-            "scope": "https://appgallery.huawei.com/#/app/C102099703?locale=zh_CN&source=appshare&subsource=C102099703",
-            "type": "mobile-application"
-          },
-          {
-            "asset_value": "CRITICAL",
-            "scope": "https://play.google.com/store/apps/details?id=com.vuitton.android&hl=fr&gl=US",
-            "type": "mobile-application-android"
-          },
-          {
-            "asset_value": "CRITICAL",
-            "scope": "https://apps.apple.com/fr/app/louis-vuitton-city-guide/id1014618396",
-            "type": "mobile-application-ios"
-          },
-          {
-            "asset_value": "CRITICAL",
-            "scope": "https://apps.apple.com/fr/app/louis-vuitton/id709101942",
-            "type": "mobile-application-ios"
-          },
-          {
-            "asset_value": "CRITICAL",
-            "scope": "https://[it | fr | us | sg | \u2026].louisvuitton.com",
-            "type": "web-application"
-          }
-        ],
-        "scopes_count": 6
-      },
-      "list": {
-        "activity_area": "Retail",
-        "archived": false,
-        "bounty": true,
-        "bounty_reward_max": 3000,
-        "bounty_reward_min": 50,
-        "country": "FR",
-        "demo": false,
-        "disabled": false,
-        "public": true,
-        "scopes_count": 6,
-        "secured": false,
-        "slug": "louis-vuitton-malletier-public-bug-bounty-program",
-        "status": "V",
-        "title": "Louis Vuitton Malletier - Public Bug Bounty Program",
         "type": "bug-bounty",
         "vdp": false
       }
