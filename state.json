@@ -130,64 +130,6 @@
         "vdp": false
       }
     },
-    "boursobank-bug-bounty-program": {
-      "detail": {
-        "out_of_scope": [
-          "All domains or subdomains not listed in the above list of 'Scopes'"
-        ],
-        "scopes": [
-          {
-            "asset_value": "HIGH",
-            "scope": "api.boursobank.com",
-            "type": "api"
-          },
-          {
-            "asset_value": "HIGH",
-            "scope": "https://play.google.com/store/apps/details?id=com.boursorama.android.clients",
-            "type": "mobile-application-android"
-          },
-          {
-            "asset_value": "HIGH",
-            "scope": "https://apps.apple.com/fr/app/boursobank/id425368900",
-            "type": "mobile-application-ios"
-          },
-          {
-            "asset_value": "HIGH",
-            "scope": "clients.boursobank.com",
-            "type": "web-application"
-          },
-          {
-            "asset_value": "HIGH",
-            "scope": "tradingboard.boursobank.com",
-            "type": "web-application"
-          },
-          {
-            "asset_value": "MEDIUM",
-            "scope": "www.boursobank.com",
-            "type": "web-application"
-          }
-        ],
-        "scopes_count": 6
-      },
-      "list": {
-        "activity_area": "Finance/Assurance",
-        "archived": false,
-        "bounty": true,
-        "bounty_reward_max": 3000,
-        "bounty_reward_min": 50,
-        "country": "FR",
-        "demo": false,
-        "disabled": false,
-        "public": true,
-        "scopes_count": 6,
-        "secured": false,
-        "slug": "boursobank-bug-bounty-program",
-        "status": "V",
-        "title": "BoursoBank Bug Bounty Program",
-        "type": "bug-bounty",
-        "vdp": false
-      }
-    },
     "bug-bounty-program-blablacar": {
       "detail": {
         "out_of_scope": [
